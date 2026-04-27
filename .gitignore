@@ -1,18 +1,18 @@
-# Data folders (VERY IMPORTANT)
+# Data folders
 data/
 filtered_json/
 recordings/
 appended_json/
 
-# Virtual env
+# Virtual environment
 capstone_vir_env/
 
-# Large files
+# Large binaries
 ffmpeg-7.0.2-amd64-static/
 
-# Secrets
-*.pem
+# Secrets (CRITICAL)
 data_server_config.json
+*.pem
 
 # Python
 __pycache__/
