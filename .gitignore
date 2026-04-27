@@ -1,0 +1,22 @@
+# Data folders (VERY IMPORTANT)
+data/
+filtered_json/
+recordings/
+appended_json/
+
+# Virtual env
+capstone_vir_env/
+
+# Large files
+ffmpeg-7.0.2-amd64-static/
+
+# Secrets
+*.pem
+data_server_config.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
